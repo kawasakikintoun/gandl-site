@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ | 株式会社キントウン</title>
+  <meta name="description" content="株式会社G&Lへのお問い合わせページです。サービス、代理店、その他のご相談を受け付けています。">
+  <link rel="icon" href="https://static.parastorage.com/client/pfavico.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/contact-form.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="G&L TOP"><img src="assets/logo-header.jpg" alt="G & L"></a>
+      <nav class="main-nav" aria-label="主要ナビゲーション">
+        <a href="index.html">TOP</a>
+        <a href="service.html">事業内容</a>
+        <a href="partner.html">パートナー募集</a>
+        <a href="company.html">会社概要</a>
+        <a href="contact.html" class="active">お問い合わせ</a>
+      </nav>
+      <a href="contact.html" class="header-action"><span class="icon-doc" aria-hidden="true"></span>お問い合わせ</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero contact-hero" aria-labelledby="contact-title">
+      <div class="section-inner subhero-grid">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h1 id="contact-title">サービス内容や代理店制度について、お気軽にご相談ください。</h1>
+          <p>2営業日以内に担当者からご返信いたします。フォームの返信は、ご登録いただいたメールアドレス宛にお送りします。</p>
+        </div>
+        <div class="contact-people" aria-hidden="true">
+          <img src="assets/contact-person-1.png" alt="">
+          <img src="assets/contact-person-2.png" alt="">
+          <img src="assets/contact-person-3.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-inner contact-layout">
+      <aside class="contact-note">
+        <p class="section-label">FORM</p>
+        <h2>お問い合わせ項目</h2>
+        <ul>
+          <li>サービスに関するご相談</li>
+          <li>代理店・業務委託に関するご相談</li>
+          <li>その他のお問い合わせ</li>
+        </ul>
+        <p>メールでも受け付けています。<br><a href="mailto:info@gandl.ltd">info@gandl.ltd</a></p>
+      </aside>
+
+      <form class="contact-form" id="contact-form" action="/api/contact" method="post" novalidate>
+        <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label>
+          <span>お問い合わせ項目</span>
+          <select name="category" required>
+            <option value="">選択してください</option>
+            <option value="サービスに関するご相談">サービスに関するご相談</option>
+            <option value="代理店・業務委託に関するご相談">代理店・業務委託に関するご相談</option>
+            <option value="その他">その他</option>
+          </select>
+        </label>
+        <label>
+          <span>お名前</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label>
+          <span>メールアドレス</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          <span>電話番号</span>
+          <input type="tel" name="phone" autocomplete="tel" required>
+        </label>
+        <label class="full">
+          <span>お問い合わせ内容</span>
+          <textarea name="message" rows="7" required></textarea>
+        </label>
+        <label class="full consent-field">
+          <input type="checkbox" name="privacy" value="同意する" required>
+          <span>個人情報の取扱いに同意します。</span>
+        </label>
+
+        <div class="full form-status" id="form-status" role="status" aria-live="polite"></div>
+        <button type="submit" class="primary-link">送信</button>
+      </form>
+    </section>
+
+    <section class="next-links" aria-label="関連ページ">
+      <a href="service.html"><span>SERVICE</span><strong>事業内容を確認する</strong><em>サービスへ</em></a>
+      <a href="partner.html"><span>PARTNER</span><strong>代理店制度を見る</strong><em>募集内容へ</em></a>
+      <a href="company.html"><span>COMPANY</span><strong>会社概要を見る</strong><em>会社情報へ</em></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="index.html" aria-label="G&L"><img src="assets/logo-footer.png" alt="G & L"></a>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a href="index.html">TOP</a>
+        <a href="service.html">事業内容</a>
+        <a href="partner.html">パートナー募集</a>
+        <a href="company.html">会社概要</a>
+        <a href="contact.html" class="active">お問い合わせ</a>
+      </nav>
+      <p>Copyright © 株式会社G&amp;L All rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
